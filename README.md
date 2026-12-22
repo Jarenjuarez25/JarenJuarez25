@@ -134,27 +134,24 @@ Cuento con experiencia preprofesional en el desarrollo y mantenimiento de aplica
 
 ## 🚀 Proyectos destacados
 
-### 🎫 Sistema de Mesa de Ayuda TI
+| Proyecto | Descripción | Tecnología principal |
+| :--- | :--- | :--- |
+| [1raBrigadaServ](https://github.com/Jarenjuarez25/1raBrigadaServ) | Sitio web informativo de la Primera Brigada de Servicios de Piura. | JavaScript |
+| [appcuartel](https://github.com/Jarenjuarez25/appcuartel) | Aplicación web para el registro de visitantes. | JavaScript |
+| [Sistema web de reservas](https://github.com/Jarenjuarez25/Sistema-web-de-reservas) | Sistema web para gestionar reservas en restaurantes. | PHP |
+| [Registro de boletería](https://github.com/Jarenjuarez25/Registro-de-boleteria) | Sistema para registrar boletos de agencias de transporte. | Desarrollo de software |
 
-Proyecto orientado a centralizar las solicitudes de soporte técnico, mejorar la gestión de incidencias y organizar la atención a usuarios mediante un sistema de tickets.
-
-**Tecnologías utilizadas:**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=php,mysql,linux,ubuntu" />
-  <img src="https://img.shields.io/badge/GLPI-0066CC?style=for-the-badge"/>
-</p>
+[Ver todos mis repositorios públicos](https://github.com/Jarenjuarez25?tab=repositories)
 
 ---
 
-### 💊 Sistema de Gestión Farmacéutica
+## 📊 Estadísticas de GitHub
 
-Desarrollo y mejora de módulos de software para la gestión de autenticación, clientes y catálogo de productos, aplicando fundamentos de ingeniería de software y pruebas funcionales.
-
-**Tecnologías utilizadas:**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=php,laravel,js,html,css,mysql,git" />
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Jarenjuarez25&amp;show_icons=true&amp;theme=tokyonight&amp;locale=es&amp;hide_border=true" alt="Estadísticas de GitHub de Jarenjuarez25" />
+</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jarenjuarez25&amp;layout=compact&amp;theme=tokyonight&amp;locale=es&amp;hide_border=true" alt="Lenguajes más utilizados en mis repositorios públicos" />
 </p>
 
 ---
