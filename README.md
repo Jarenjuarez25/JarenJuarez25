@@ -1,103 +1,239 @@
-### He people👋
 
 
-<div align="center">
-    <img src="https://raw.githubusercontent.com/Niefee/niefee/master/assets/fly.webp" height="120px" />
-</div>
-
-
-<!--Header Name-->
-# <img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> ɪ'ᴍ Jaren! 
-<br /> 
-
-  <!-- Profile Picture -->
-<img align="left" height="150" src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExNjV4N2FrZnM1dmxoMTF3ZGdodzY5aXRjODhhc24yaW90Y3hhZ2I4OSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/QDjpIL6oNCVZ4qzGs7/giphy.webp"/>
-
-  <!-- Description -->
-```diff
-@@ 💻University student of systems engineering.@@
-#  👨‍💻 I am 21 years old.
--  🚀 Optimizing web pages.
-!  ✨ If you can imagine, it you can program it. 
-
-```
-
-<!--End Intro-->
-
-
----
-<br />
-
-<!--Languages and Tools Section-->       
-<h3 align="left">Languages and Tools:</h3>
-
-- Backend
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=php,java,py,express" />
-  </a>
+<!-- ENCABEZADO -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1D4ED8,100:00D4FF&height=200&section=header&text=Jaren%20Juarez&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Ingenieria%20de%20Sistemas&descAlignY=60&descSize=18"/>
 </p>
 
-- Frontend
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,materialui,css,html" />
-  </a>
+<h1 align="center">¡Hola, soy Jaren! 👋</h1>
+
+<h3 align="center">
+  Egresado de Ingeniería de Sistemas | Desarrollador de Software | Soporte TI
+</h3>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Desarrollo+Full+Stack;Soporte+TI+e+Infraestructura;Inteligencia+Artificial+e+IoT;Aprendiendo+nuevas+tecnologias" />
 </p>
-
-- Database
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=mysql,postgresql" />
-  </a>
-</p>
-
-
-- Tools
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,xd,idea,vscode,linux" />
-  </a>
-</p>
-
-<br/>
 
 ---
 
-<!--Dynamic Quote card updated everyday at 12 PM--> 
-<h2 align="center">🌟 Tʜᴏᴜɢʜᴛ ᴏғ ᴛʜᴇ Dᴀʏ 🌟</h2>
+## 👨‍💻 Sobre mí
 
-<!--STARTS_HERE_QUOTE_CARD-->
-<p align="center">
-    <img src="https://readme-daily-quotes.vercel.app/api?&quote=Music%20is%20like%20creating%20an%20emotional%20painting.%20The%20sounds%20are%20the%20colors.&theme=dark&bg_color=011627&author_color=ffeb95">
-</p>
-<!--ENDS_HERE_QUOTE_CARD-->
+<img align="right" width="250" src="https://raw.githubusercontent.com/Niefee/niefee/master/assets/fly.webp"/>
 
+Soy egresado de Ingeniería de Sistemas de la Universidad César Vallejo, apasionado por el desarrollo de software, la innovación tecnológica y la resolución de problemas mediante soluciones informáticas.
 
-<!--Contact Section--> 
+Cuento con experiencia preprofesional en el desarrollo y mantenimiento de aplicaciones, soporte técnico, bases de datos y redes informáticas.
 
-<h2 align="center">🤝 Cᴏɴɴᴇᴄᴛ Wɪᴛʜ Mᴇ 🤝 </h2>
-<div align="center">
- <a href="https://www.linkedin.com/in/jaren-juarez-saldarriaga-6751b1253/" target="_blank">
-<img src=https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white alt=linkedin style="margin-bottom: 5px;" />
-</a>
-  
-<a href="mailto:jarenjuarezsaldarriaga25@gmail.com" target="_blank">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt=kirannaragund197@gmail.com mail style="margin-bottom: 5px;" />
-</a>
+- 🎓 Egresado de Ingeniería de Sistemas.
+- 🏅 Perteneciente al tercio superior.
+- 💻 Experiencia en desarrollo de software.
+- 🛠️ Experiencia en soporte técnico y resolución de incidencias.
+- 🌐 Conocimientos en redes, servidores e infraestructura TI.
+- 🤖 Interesado en Inteligencia Artificial, IoT y automatización.
+- 🚀 Apasionado por la innovación tecnológica.
+- 📚 Comprometido con el aprendizaje continuo.
+- 📍 Piura, Perú.
 
-<a href="https://www.instagram.com/jarenlt/" target="_blank">
-<img src=https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white alt=kiran_a_n Instagram style="margin-bottom: 5px;" />
-</a>
+> "Si puedes imaginarlo, puedes hacerlo posible mediante la tecnología."
 
-<a href="https://x.com/JarenJuare56263" target="_blank">
-<img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="kiran__a__n Twitter" style="margin-bottom: 5px;" />
-</a>
-</div>
+<br clear="both"/>
 
-<!--Footer--> 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=65&section=footer"/>
+---
+
+## 🛠️ Tecnologías y herramientas
+
+### 🎨 Desarrollo Frontend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,materialui" />
 </p>
 
-------
+### ⚙️ Desarrollo Backend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=php,laravel,java,python,nodejs,express" />
+</p>
+
+### 🗄️ Bases de datos
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,postgresql" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white"/>
+</p>
+
+### 🖥️ Sistemas operativos y servidores
+
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,windows" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Ubuntu_Server-E95420?style=for-the-badge&logo=ubuntu&logoColor=white"/>
+</p>
+
+### 🌐 Redes e infraestructura TI
+
+<p>
+  <img src="https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GLPI-0066CC?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Soporte_TI-334155?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Gestion_de_Incidencias-2563EB?style=for-the-badge"/>
+</p>
+
+### 🤖 Inteligencia Artificial e IoT
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,arduino" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Inteligencia_Artificial-7C3AED?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Internet_de_las_Cosas-0891B2?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Automatizacion-059669?style=for-the-badge"/>
+</p>
+
+### 🔧 Herramientas de desarrollo y control de versiones
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,xd" />
+</p>
+
+---
+
+## 💼 Experiencia profesional
+
+### 👨‍💻 Desarrollo de software
+
+- Desarrollo y mantenimiento de aplicaciones.
+- Diseño e implementación de interfaces de usuario.
+- Desarrollo de módulos de autenticación y gestión de información.
+- Consultas y operaciones en bases de datos.
+- Análisis de requerimientos funcionales.
+- Pruebas funcionales y corrección de errores.
+- Control de versiones mediante Git y GitHub.
+- Aplicación de metodologías ágiles de desarrollo.
+
+### 🛠️ Soporte técnico e infraestructura TI
+
+- Atención y soporte técnico a usuarios.
+- Diagnóstico y resolución de problemas informáticos.
+- Instalación y configuración de software.
+- Solución de problemas de hardware y conectividad.
+- Gestión de incidencias tecnológicas.
+- Configuración de servidores Linux en entornos de pruebas.
+- Manejo de herramientas de mesa de ayuda.
+
+---
+
+## 🚀 Proyectos destacados
+
+### 🎫 Sistema de Mesa de Ayuda TI
+
+Proyecto orientado a centralizar las solicitudes de soporte técnico, mejorar la gestión de incidencias y organizar la atención a usuarios mediante un sistema de tickets.
+
+**Tecnologías utilizadas:**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=php,mysql,linux,ubuntu" />
+  <img src="https://img.shields.io/badge/GLPI-0066CC?style=for-the-badge"/>
+</p>
+
+---
+
+### 💊 Sistema de Gestión Farmacéutica
+
+Desarrollo y mejora de módulos de software para la gestión de autenticación, clientes y catálogo de productos, aplicando fundamentos de ingeniería de software y pruebas funcionales.
+
+**Tecnologías utilizadas:**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=php,laravel,js,html,css,mysql,git" />
+</p>
+
+---
+
+## 🧠 Áreas de interés profesional
+
+- 💻 Desarrollo Full Stack.
+- ⚙️ Ingeniería de Software.
+- 🤖 Inteligencia Artificial.
+- 📊 Machine Learning.
+- 📡 Internet de las Cosas (IoT).
+- ☁️ Computación en la nube.
+- 🔄 Automatización de procesos.
+- 🖥️ Administración de sistemas.
+- 🌐 Redes e infraestructura tecnológica.
+- 🔐 Ciberseguridad.
+
+---
+
+## 🎯 Competencias profesionales
+
+- Capacidad de análisis y resolución de problemas.
+- Pensamiento lógico y crítico.
+- Trabajo en equipo.
+- Adaptabilidad a nuevas tecnologías.
+- Comunicación efectiva.
+- Organización y responsabilidad.
+- Aprendizaje autónomo.
+- Orientación a resultados.
+- Mejora continua.
+
+---
+
+## 🎓 Formación académica
+
+**Universidad César Vallejo**
+
+- Carrera: Ingeniería de Sistemas.
+- Grado académico: Egresado.
+- Año de egreso: 2026.
+- Rendimiento académico: Tercio superior.
+
+---
+
+## 🌎 Idiomas
+
+- 🇵🇪 Español: Nativo.
+- 🇺🇸 Inglés: Intermedio.
+
+---
+
+## 🤝 Conecta conmigo
+
+<p align="center">
+
+<a href="https://www.linkedin.com/in/jaren-juarez-saldarriaga-6751b1253/">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:jarenjuarezsaldarriaga25@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://www.instagram.com/jarenlt/">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+
+<a href="https://x.com/JarenJuare56263">
+  <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/>
+</a>
+
+</p>
+
+---
+
+<p align="center">
+  <strong>Desarrollando soluciones, resolviendo problemas y aprendiendo constantemente.</strong>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1D4ED8,100:00D4FF&height=100&section=footer"/>
+</p>
